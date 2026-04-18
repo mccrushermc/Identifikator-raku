@@ -1,0 +1,8 @@
+{
+  "name": "Identifikátor raků",
+  "description": "Aplikace pro identifikaci druhů raků z fotografií pomocí umělé inteligence Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
